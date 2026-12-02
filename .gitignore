@@ -55,4 +55,4 @@ src/*.so
 src/*.dll
 
 #other
-*.nb.html
+# *.nb.html
